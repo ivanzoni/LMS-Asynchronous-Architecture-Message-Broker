@@ -1,0 +1,17 @@
+# Python & Django
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+db.sqlite3
+
+# Virtual Environments
+venv/
+env/
+
+# Environment Variables
+.env
+
+# JWT Keys (Sangat Penting!)
+jwt-signing.pem
+jwt-signing.pub

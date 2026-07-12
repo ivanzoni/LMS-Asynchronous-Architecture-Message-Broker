@@ -1,0 +1,15 @@
+Django==5.2           
+psycopg2-binary==2.9.9
+Pillow==11.2.1
+python-decouple==3.8
+django-silk==5.4.3
+gunicorn==22.0.0
+django-ninja==1.1
+django-ninja-simple-jwt
+django-ratelimit
+redis
+django-redis
+pymongo==4.6.1
+celery>=5.3,<6.0
+kombu>=5.3,<6.0
+flower>=2.0,<3.0
